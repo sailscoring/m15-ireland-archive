@@ -1,0 +1,88 @@
+{
+  "publications": {
+    "03e1d4e6-e88d-4b14-b0a2-27e2a9b85231": {
+      "asPublished": false,
+      "contentHash": "8b9c556123d36f6333e7f6d7f6496a9ac66b41d9fd05ef0bbdde98433456a1e8",
+      "dataFile": "2026/2026-westerns-lough-derg.sailscoring.json",
+      "name": "2026 Westerns - Lough Derg",
+      "pages": [
+        "2026/westerns/standings.html"
+      ],
+      "publishedAt": "2026-07-30T21:11:25.980Z",
+      "seriesId": "6f72b2da-1a70-4d6f-9619-3b591f16ee7b",
+      "slug": "2026",
+      "status": "published"
+    },
+    "545abb09-00f5-4096-be23-603e3edec6cf": {
+      "asPublished": false,
+      "contentHash": "a2b563163ff242cedc19c5ce47135126177086d019a21504db7b3a184dfb8a92",
+      "dataFile": "2026/m15-september-sprint-2026.sailscoring.json",
+      "name": "M15 September Sprint 2026",
+      "pages": [
+        "2026/september-sprint/standings.html",
+        "2026/september-sprint/race-results.html",
+        "2026/september-sprint/entries.html"
+      ],
+      "publishedAt": "2026-09-29T15:38:39.728Z",
+      "seriesId": "39dd5887-6079-443f-a562-284e91c23e66",
+      "slug": "2026",
+      "status": "published"
+    },
+    "5c279ad0-e4f7-4d10-b535-bdf3772f90e8": {
+      "asPublished": false,
+      "contentHash": "b4ee5d1b8ab3953a03ea56035894002e57c6d967152eb0fc6204e8b190331eff",
+      "dataFile": "2026/count-down-to-christmas-dun-laoghaire.sailscoring.json",
+      "name": "Count down to Christmas Dun Laoghaire",
+      "pages": [
+        "2026/count-down-to-christmas-dun-laoghaire/standings.html",
+        "2026/count-down-to-christmas-dun-laoghaire/entries.html"
+      ],
+      "publishedAt": "2026-12-13T09:32:07.325Z",
+      "seriesId": "9a4b08d8-9151-49dd-9b9b-3c98783098f0",
+      "slug": "2026",
+      "status": "published"
+    },
+    "8209379c-d538-4c9d-980f-6e19baa935c6": {
+      "asPublished": false,
+      "contentHash": "4fb479e0b747433060418713c69d2a5acfe6c709254f297db5f790810f50515e",
+      "dataFile": "2026/2026-easterns-dun-laoghaire.sailscoring.json",
+      "name": "2026 Easterns - Dun Laoghaire",
+      "pages": [
+        "2026/easterns/standings.html"
+      ],
+      "publishedAt": "2026-07-30T21:14:53.411Z",
+      "seriesId": "b972f269-31aa-4e00-997b-09f1997c115a",
+      "slug": "2026",
+      "status": "published"
+    },
+    "fb9635a1-035f-44a4-8f02-117ceb45c287": {
+      "asPublished": false,
+      "contentHash": "bd2a13fddcc90146b9c7b7f994d1300f605c8dc2ed0f9544f1d08f056025e4a0",
+      "dataFile": "2026/2026-northerns-howth-yc.sailscoring.json",
+      "name": "2026 Northerns - Howth YC",
+      "pages": [
+        "2026/northerns/standings.html"
+      ],
+      "publishedAt": "2026-09-27T07:28:46.547Z",
+      "seriesId": "deb9f775-e1a4-4f18-a23a-e743112ba177",
+      "slug": "2026",
+      "status": "published"
+    },
+    "fd9869f1-ed68-43a5-b85c-14cf859f004f": {
+      "asPublished": false,
+      "contentHash": "cde2df7be98943391ccc99f43cdb7d450ec59c0c9aa9d7c4a5736eeb5430d749",
+      "dataFile": "2026/hyc-m15-autumn-league.sailscoring.json",
+      "name": "HYC M15 Autumn League",
+      "pages": [
+        "2026/hyc-m15-autumn-league/standings.html",
+        "2026/hyc-m15-autumn-league/entries.html"
+      ],
+      "publishedAt": "2026-10-31T20:07:16.700Z",
+      "seriesId": "129d32b7-9bef-4e2e-967e-3045546f37b3",
+      "slug": "2026",
+      "status": "published"
+    }
+  },
+  "version": 1,
+  "workspace": "m15"
+}
