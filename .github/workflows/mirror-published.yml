@@ -1,0 +1,22 @@
+# Mirror what the m15 workspace publishes on Sail Scoring into published/: the
+# stored pages and the `.sailscoring.json` data files.
+#
+# The job itself is the app repo's reusable workflow, which merges its own pull
+# request, and does nothing while the key is unset. published/ is a record, not
+# ingest input, so no as-published ingest follows it.
+name: mirror-published
+run-name: Mirror the m15 workspace's publications
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: 5 6 * * *
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  mirror:
+    uses: sailscoring/sailscoring/.github/workflows/mirror-published.yml@main
+    with:
+      workspace: m15
+    secrets:
+      token: ${{ secrets.SAILSCORING_ARCHIVIST_TOKEN }}

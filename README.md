@@ -73,11 +73,23 @@ slug is a public URL. Changing either is a migration, not a rename.
 The 2026 page is headed "Results are provisional as of 14:22 on August 23,
 2026" and was never re-published as final; it is ingested as published.
 
+## Mirror of what's published on Sail Scoring
+
+`.github/workflows/mirror-published.yml` copies what the `m15` workspace
+publishes on Sail Scoring into `published/` once a day: each page as stored,
+and its `.sailscoring.json` data file, laid out as below `/p/m15/`, with a
+`manifest.json` of every publication. It leaves out the as-published series,
+whose source is already here, and keeps the files of anything later taken down.
+Nothing in `published/` is edited by hand or ingested. The app's
+`docs/design/as-published-archives.md` describes the job.
+
 ## Licensing
 
 - **Code** — `scripts/`: [MIT](LICENSE).
 - **Normalised data & docs** — `sources/events.json`,
   `as-published.config.json`, `README.md`: [CC0 1.0](LICENSE-DATA).
+- **Mirrored results** — `published/`: **not covered by either license**, for
+  the same reason as the source pages.
 - **Source pages** — the verbatim captures under `sources/sailwave.com/`:
   **not covered by either license.** These are results published by their
   organising clubs (hosted by Sailwave), included only for reproducibility.
